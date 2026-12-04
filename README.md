@@ -38,3 +38,49 @@ Tracking daily Java & DSA practice problems for Phase 1 placement training.
 | 30 | Perimeter of a square | Done | [Q30_PerimeterOfSquare.java](Day01_Java_Basics/Q30_PerimeterOfSquare.java) |
 | 31 | Perimeter of a rectangle | Done | [Q31_PerimeterOfRectangle.java](Day01_Java_Basics/Q31_PerimeterOfRectangle.java) |
 | 32 | Perimeter of a triangle | Done | [Q32_PerimeterOfTriangle.java](Day01_Java_Basics/Q32_PerimeterOfTriangle.java) |
+
+## Day 02 — Conditionals, Character Checks, Geometry & Switch Case
+
+| # | Problem | Status | Solution |
+|---|---------|--------|----------|
+| 01 | Greatest among two numbers | Done | [Q01_GreatestOfTwo.java](Day02_Conditionals/Q01_GreatestOfTwo.java) |
+| 02 | Smallest among two numbers | Done | [Q02_SmallestOfTwo.java](Day02_Conditionals/Q02_SmallestOfTwo.java) |
+| 03 | Check odd or even | Done | [Q03_OddOrEven.java](Day02_Conditionals/Q03_OddOrEven.java) |
+| 04 | Difference between two numbers is even or odd | Done | [Q04_DifferenceOddOrEven.java](Day02_Conditionals/Q04_DifferenceOddOrEven.java) |
+| 05 | Check whether a number is a 3-digit number | Done | [Q05_ThreeDigitNumber.java](Day02_Conditionals/Q05_ThreeDigitNumber.java) |
+| 06 | Greatest among three numbers | Done | [Q06_GreatestOfThree.java](Day02_Conditionals/Q06_GreatestOfThree.java) |
+| 07 | Smallest among three numbers | Done | [Q07_SmallestOfThree.java](Day02_Conditionals/Q07_SmallestOfThree.java) |
+| 08 | Last digit of a number is divisible by 3 | Done | [Q08_LastDigitDivisibleBy3.java](Day02_Conditionals/Q08_LastDigitDivisibleBy3.java) |
+| 09 | Check odd or even using bitwise operator | Done | [Q09_OddOrEvenBitwise.java](Day02_Conditionals/Q09_OddOrEvenBitwise.java) |
+| 10 | Sum of two numbers is even or odd | Done | [Q10_SumOddOrEven.java](Day02_Conditionals/Q10_SumOddOrEven.java) |
+| 11 | First digit of a 3-digit number is odd or even | Done | [Q11_FirstDigitOddOrEven.java](Day02_Conditionals/Q11_FirstDigitOddOrEven.java) |
+| 12 | Last digit of a number is odd or even | Done | [Q12_LastDigitOddOrEven.java](Day02_Conditionals/Q12_LastDigitOddOrEven.java) |
+| 13 | Number is positive, negative, or zero | Done | [Q13_PositiveNegativeZero.java](Day02_Conditionals/Q13_PositiveNegativeZero.java) |
+| 14 | Number is divisible by both 3 and 5 | Done | [Q14_DivisibleBy3And5.java](Day02_Conditionals/Q14_DivisibleBy3And5.java) |
+| 15 | Number is divisible by either 3 or 7 | Done | [Q15_DivisibleBy3Or7.java](Day02_Conditionals/Q15_DivisibleBy3Or7.java) |
+| 16 | Number is divisible by 2 and 5 but not by 8 | Done | [Q16_DivisibleBy2And5Not8.java](Day02_Conditionals/Q16_DivisibleBy2And5Not8.java) |
+| 17 | Two numbers have the same last digit | Done | [Q17_SameLastDigit.java](Day02_Conditionals/Q17_SameLastDigit.java) |
+| 18 | Single-digit, two-digit, or three-digit number | Done | [Q18_DigitCountCategory.java](Day02_Conditionals/Q18_DigitCountCategory.java) |
+| 19 | Product of two numbers is positive or negative | Done | [Q19_ProductSign.java](Day02_Conditionals/Q19_ProductSign.java) |
+| 20 | ASCII value of a character is even or odd | Done | [Q20_AsciiOddOrEven.java](Day02_Conditionals/Q20_AsciiOddOrEven.java) |
+| 21 | Character is a vowel or consonant | Done | [Q21_VowelOrConsonant.java](Day02_Conditionals/Q21_VowelOrConsonant.java) |
+| 22 | Character is uppercase, lowercase, digit, or special symbol | Done | [Q22_CharTypeCheck.java](Day02_Conditionals/Q22_CharTypeCheck.java) |
+| 23 | Character is alphabet or not | Done | [Q23_IsAlphabet.java](Day02_Conditionals/Q23_IsAlphabet.java) |
+| 24 | Character is a digit or not | Done | [Q24_IsDigit.java](Day02_Conditionals/Q24_IsDigit.java) |
+| 25 | Two characters are equal or not | Done | [Q25_CharsEqualOrNot.java](Day02_Conditionals/Q25_CharsEqualOrNot.java) |
+| 26 | Triangle is equilateral, isosceles, or scalene | Done | [Q26_TriangleType.java](Day02_Conditionals/Q26_TriangleType.java) |
+| 27 | Triangle is right-angled or not | Done | [Q27_RightAngledTriangle.java](Day02_Conditionals/Q27_RightAngledTriangle.java) |
+| 28 | Quadrant of a point `(x, y)` | Done | [Q28_PointQuadrant.java](Day02_Conditionals/Q28_PointQuadrant.java) |
+| 29 | Sum of three angles forms a valid triangle | Done | [Q29_ValidTriangleAngles.java](Day02_Conditionals/Q29_ValidTriangleAngles.java) |
+| 30 | Three sides form a valid triangle | Done | [Q30_ValidTriangleSides.java](Day02_Conditionals/Q30_ValidTriangleSides.java) |
+| 31 | Four sides form a square or rectangle | Done | [Q31_SquareOrRectangle.java](Day02_Conditionals/Q31_SquareOrRectangle.java) |
+| 32 | Year is a leap year or not | Done | [Q32_LeapYear.java](Day02_Conditionals/Q32_LeapYear.java) |
+| 33 | Year is a century year or not | Done | [Q33_CenturyYear.java](Day02_Conditionals/Q33_CenturyYear.java) |
+| 34 | First two digits and last two digits of a year are equal | Done | [Q34_YearHalfDigitsEqual.java](Day02_Conditionals/Q34_YearHalfDigitsEqual.java) |
+| 35 | Two given years have the same last digit | Done | [Q35_SameLastDigitYears.java](Day02_Conditionals/Q35_SameLastDigitYears.java) |
+| 36 | Valid year & month and number of days in month | Done | [Q36_DaysInMonth.java](Day02_Conditionals/Q36_DaysInMonth.java) |
+| 37 | Arithmetic calculator using switch case | Done | [Q37_SwitchCalculator.java](Day02_Conditionals/Q37_SwitchCalculator.java) |
+| 38 | Grade of a student based on marks | Done | [Q38_StudentGrade.java](Day02_Conditionals/Q38_StudentGrade.java) |
+| 39 | Day number (`1`–`7`) is weekday or weekend | Done | [Q39_WeekdayOrWeekend.java](Day02_Conditionals/Q39_WeekdayOrWeekend.java) |
+| 40 | Season based on month number using switch case | Done | [Q40_SeasonByMonth.java](Day02_Conditionals/Q40_SeasonByMonth.java) |
+| 41 | Mini ATM simulation using switch case | Done | [Q41_MiniAtmSwitch.java](Day02_Conditionals/Q41_MiniAtmSwitch.java) |
