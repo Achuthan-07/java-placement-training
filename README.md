@@ -84,3 +84,33 @@ Tracking daily Java & DSA practice problems for Phase 1 placement training.
 | 39 | Day number (`1`–`7`) is weekday or weekend | Done | [Q39_WeekdayOrWeekend.java](Day02_Conditionals/Q39_WeekdayOrWeekend.java) |
 | 40 | Season based on month number using switch case | Done | [Q40_SeasonByMonth.java](Day02_Conditionals/Q40_SeasonByMonth.java) |
 | 41 | Mini ATM simulation using switch case | Done | [Q41_MiniAtmSwitch.java](Day02_Conditionals/Q41_MiniAtmSwitch.java) |
+
+## Day 03 — Loops, Number Crunching & Pattern Printing
+
+| # | Problem | Status | Solution |
+|---|---------|--------|----------|
+| 01 | Armstrong number check (`N`-digit) | Done | [Q01_ArmstrongNumber.java](Day03_Loops_And_Patterns/Q01_ArmstrongNumber.java) |
+| 02 | Palindrome number check | Done | [Q02_PalindromeNumber.java](Day03_Loops_And_Patterns/Q02_PalindromeNumber.java) |
+| 03 | Adam number check | Done | [Q03_AdamNumber.java](Day03_Loops_And_Patterns/Q03_AdamNumber.java) |
+| 04 | Strong (Krishnamurthy) number check | Done | [Q04_StrongNumber.java](Day03_Loops_And_Patterns/Q04_StrongNumber.java) |
+| 05 | Magic number check (digit sum × reverse) | Done | [Q05_MagicNumber.java](Day03_Loops_And_Patterns/Q05_MagicNumber.java) |
+| 06 | Abundant, Deficient, or Perfect number | Done | [Q06_AbundantDeficientPerfect.java](Day03_Loops_And_Patterns/Q06_AbundantDeficientPerfect.java) |
+| 07 | Amicable numbers check | Done | [Q07_AmicableNumbers.java](Day03_Loops_And_Patterns/Q07_AmicableNumbers.java) |
+| 08 | Prime number check | Done | [Q08_PrimeCheck.java](Day03_Loops_And_Patterns/Q08_PrimeCheck.java) |
+| 09 | Fibonacci series up to `N` terms | Done | [Q09_FibonacciSeries.java](Day03_Loops_And_Patterns/Q09_FibonacciSeries.java) |
+| 10 | Factorial of a number | Done | [Q10_Factorial.java](Day03_Loops_And_Patterns/Q10_Factorial.java) |
+| 11 | Count digits and sum of digits | Done | [Q11_SumAndCountOfDigits.java](Day03_Loops_And_Patterns/Q11_SumAndCountOfDigits.java) |
+| 12 | GCD and LCM of two numbers | Done | [Q12_GcdAndLcm.java](Day03_Loops_And_Patterns/Q12_GcdAndLcm.java) |
+| 13 | Harshad (Niven) number check | Done | [Q13_HarshadNumber.java](Day03_Loops_And_Patterns/Q13_HarshadNumber.java) |
+| 14 | Automorphic number check | Done | [Q14_AutomorphicNumber.java](Day03_Loops_And_Patterns/Q14_AutomorphicNumber.java) |
+| 15 | Multiplication table of `N` | Done | [Q15_MultiplicationTable.java](Day03_Loops_And_Patterns/Q15_MultiplicationTable.java) |
+| 16 | Hollow square star pattern | Done | [Q16_HollowSquarePattern.java](Day03_Loops_And_Patterns/Q16_HollowSquarePattern.java) |
+| 17 | Main diagonal star pattern | Done | [Q17_MainDiagonalPattern.java](Day03_Loops_And_Patterns/Q17_MainDiagonalPattern.java) |
+| 18 | Cross (`X`) star pattern | Done | [Q18_XPattern.java](Day03_Loops_And_Patterns/Q18_XPattern.java) |
+| 19 | Top-left border + `X` star pattern | Done | [Q19_BorderAndXPattern.java](Day03_Loops_And_Patterns/Q19_BorderAndXPattern.java) |
+| 20 | Right-angled triangle star pattern | Done | [Q20_RightTriangleStar.java](Day03_Loops_And_Patterns/Q20_RightTriangleStar.java) |
+| 21 | Inverted right-angled triangle pattern | Done | [Q21_InvertedRightTriangle.java](Day03_Loops_And_Patterns/Q21_InvertedRightTriangle.java) |
+| 22 | Number triangle pattern (`1`, `1 2`, `1 2 3`) | Done | [Q22_NumberTriangle.java](Day03_Loops_And_Patterns/Q22_NumberTriangle.java) |
+| 23 | Centered star pyramid pattern | Done | [Q23_PyramidPattern.java](Day03_Loops_And_Patterns/Q23_PyramidPattern.java) |
+| 24 | Inverted star pyramid pattern | Done | [Q24_InvertedPyramidPattern.java](Day03_Loops_And_Patterns/Q24_InvertedPyramidPattern.java) |
+| 25 | Diamond star pattern | Done | [Q25_DiamondPattern.java](Day03_Loops_And_Patterns/Q25_DiamondPattern.java) |
