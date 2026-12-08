@@ -114,3 +114,33 @@ Tracking daily Java & DSA practice problems for Phase 1 placement training.
 | 23 | Centered star pyramid pattern | Done | [Q23_PyramidPattern.java](Day03_Loops_And_Patterns/Q23_PyramidPattern.java) |
 | 24 | Inverted star pyramid pattern | Done | [Q24_InvertedPyramidPattern.java](Day03_Loops_And_Patterns/Q24_InvertedPyramidPattern.java) |
 | 25 | Diamond star pattern | Done | [Q25_DiamondPattern.java](Day03_Loops_And_Patterns/Q25_DiamondPattern.java) |
+
+## Day 04 — Array Basics
+
+| # | Problem | Status | Solution |
+|---|---------|--------|----------|
+| 01 | Read `N` elements and print array | Done | [Q01_ReadAndPrintArray.java](Day04_Arrays/Q01_ReadAndPrintArray.java) |
+| 02 | Print array elements in reverse order | Done | [Q02_PrintArrayReverse.java](Day04_Arrays/Q02_PrintArrayReverse.java) |
+| 03 | Sum and average of array elements | Done | [Q03_SumAndAverageOfArray.java](Day04_Arrays/Q03_SumAndAverageOfArray.java) |
+| 04 | Maximum element in an array | Done | [Q04_MaxElementInArray.java](Day04_Arrays/Q04_MaxElementInArray.java) |
+| 05 | Minimum element in an array | Done | [Q05_MinElementInArray.java](Day04_Arrays/Q05_MinElementInArray.java) |
+| 06 | Count even and odd elements | Done | [Q06_CountEvenAndOdd.java](Day04_Arrays/Q06_CountEvenAndOdd.java) |
+| 07 | Count positive, negative, and zero elements | Done | [Q07_CountPosNegZero.java](Day04_Arrays/Q07_CountPosNegZero.java) |
+| 08 | Sum of elements at even and odd indices | Done | [Q08_SumAtEvenAndOddIndices.java](Day04_Arrays/Q08_SumAtEvenAndOddIndices.java) |
+| 09 | Linear search in an array | Done | [Q09_LinearSearch.java](Day04_Arrays/Q09_LinearSearch.java) |
+| 10 | Count frequency of a target element | Done | [Q10_CountFrequencyOfElement.java](Day04_Arrays/Q10_CountFrequencyOfElement.java) |
+| 11 | Copy elements from one array to another | Done | [Q11_CopyArray.java](Day04_Arrays/Q11_CopyArray.java) |
+| 12 | Reverse an array in-place | Done | [Q12_ReverseArrayInPlace.java](Day04_Arrays/Q12_ReverseArrayInPlace.java) |
+| 13 | Second largest distinct element | Done | [Q13_SecondLargestElement.java](Day04_Arrays/Q13_SecondLargestElement.java) |
+| 14 | Second smallest distinct element | Done | [Q14_SecondSmallestElement.java](Day04_Arrays/Q14_SecondSmallestElement.java) |
+| 15 | Check if array is sorted (ascending) | Done | [Q15_CheckArraySorted.java](Day04_Arrays/Q15_CheckArraySorted.java) |
+| 16 | Swap first and last elements | Done | [Q16_SwapFirstAndLast.java](Day04_Arrays/Q16_SwapFirstAndLast.java) |
+| 17 | Replace negative numbers with zero | Done | [Q17_ReplaceNegativesWithZero.java](Day04_Arrays/Q17_ReplaceNegativesWithZero.java) |
+| 18 | Print unique elements in an array | Done | [Q18_PrintUniqueElements.java](Day04_Arrays/Q18_PrintUniqueElements.java) |
+| 19 | Count duplicate elements in an array | Done | [Q19_CountDuplicates.java](Day04_Arrays/Q19_CountDuplicates.java) |
+| 20 | Merge two arrays | Done | [Q20_MergeTwoArrays.java](Day04_Arrays/Q20_MergeTwoArrays.java) |
+| 21 | Left-rotate array by 1 position | Done | [Q21_LeftRotateByOne.java](Day04_Arrays/Q21_LeftRotateByOne.java) |
+| 22 | Right-rotate array by 1 position | Done | [Q22_RightRotateByOne.java](Day04_Arrays/Q22_RightRotateByOne.java) |
+| 23 | Move all zeros to the end | Done | [Q23_MoveZerosToEnd.java](Day04_Arrays/Q23_MoveZerosToEnd.java) |
+| 24 | Remove duplicates from sorted array | Done | [Q24_RemoveDuplicatesSorted.java](Day04_Arrays/Q24_RemoveDuplicatesSorted.java) |
+| 25 | Find pairs with a given sum | Done | [Q25_PairWithGivenSum.java](Day04_Arrays/Q25_PairWithGivenSum.java) |
