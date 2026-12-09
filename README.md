@@ -144,3 +144,33 @@ Tracking daily Java & DSA practice problems for Phase 1 placement training.
 | 23 | Move all zeros to the end | Done | [Q23_MoveZerosToEnd.java](Day04_Arrays/Q23_MoveZerosToEnd.java) |
 | 24 | Remove duplicates from sorted array | Done | [Q24_RemoveDuplicatesSorted.java](Day04_Arrays/Q24_RemoveDuplicatesSorted.java) |
 | 25 | Find pairs with a given sum | Done | [Q25_PairWithGivenSum.java](Day04_Arrays/Q25_PairWithGivenSum.java) |
+
+## Day 05 — Intermediate Loops & Arrays
+
+| # | Problem | Status | Solution |
+|---|---------|--------|----------|
+| 01 | Print prime numbers in a range `[L, R]` | Done | [Q01_PrimesInRange.java](Day05_Intermediate_Loops_Arrays/Q01_PrimesInRange.java) |
+| 02 | Print prime factors of `N` | Done | [Q02_PrimeFactors.java](Day05_Intermediate_Loops_Arrays/Q02_PrimeFactors.java) |
+| 03 | Convert decimal to binary | Done | [Q03_DecimalToBinary.java](Day05_Intermediate_Loops_Arrays/Q03_DecimalToBinary.java) |
+| 04 | Convert binary to decimal | Done | [Q04_BinaryToDecimal.java](Day05_Intermediate_Loops_Arrays/Q04_BinaryToDecimal.java) |
+| 05 | `N`-th Fibonacci number | Done | [Q05_NthFibonacci.java](Day05_Intermediate_Loops_Arrays/Q05_NthFibonacci.java) |
+| 06 | Power `a^b` without `Math.pow` | Done | [Q06_PowerWithoutMathPow.java](Day05_Intermediate_Loops_Arrays/Q06_PowerWithoutMathPow.java) |
+| 07 | Kaprekar number check | Done | [Q07_KaprekarNumber.java](Day05_Intermediate_Loops_Arrays/Q07_KaprekarNumber.java) |
+| 08 | Pascal's triangle up to `N` rows | Done | [Q08_PascalTriangle.java](Day05_Intermediate_Loops_Arrays/Q08_PascalTriangle.java) |
+| 09 | Hollow diamond star pattern | Done | [Q09_HollowDiamondPattern.java](Day05_Intermediate_Loops_Arrays/Q09_HollowDiamondPattern.java) |
+| 10 | Butterfly star pattern | Done | [Q10_ButterflyPattern.java](Day05_Intermediate_Loops_Arrays/Q10_ButterflyPattern.java) |
+| 11 | Left-rotate array by `K` positions (reversal) | Done | [Q11_LeftRotateByK.java](Day05_Intermediate_Loops_Arrays/Q11_LeftRotateByK.java) |
+| 12 | Right-rotate array by `K` positions (reversal) | Done | [Q12_RightRotateByK.java](Day05_Intermediate_Loops_Arrays/Q12_RightRotateByK.java) |
+| 13 | Missing number in `1..N` | Done | [Q13_MissingNumber.java](Day05_Intermediate_Loops_Arrays/Q13_MissingNumber.java) |
+| 14 | Maximum subarray sum (Kadane's algorithm) | Done | [Q14_MaximumSubarraySum.java](Day05_Intermediate_Loops_Arrays/Q14_MaximumSubarraySum.java) |
+| 15 | Leaders in an array | Done | [Q15_LeadersInArray.java](Day05_Intermediate_Loops_Arrays/Q15_LeadersInArray.java) |
+| 16 | Equilibrium index of an array | Done | [Q16_EquilibriumIndex.java](Day05_Intermediate_Loops_Arrays/Q16_EquilibriumIndex.java) |
+| 17 | Frequency of all distinct elements | Done | [Q17_FrequencyOfAllElements.java](Day05_Intermediate_Loops_Arrays/Q17_FrequencyOfAllElements.java) |
+| 18 | Majority element (`> N/2` occurrences) | Done | [Q18_MajorityElement.java](Day05_Intermediate_Loops_Arrays/Q18_MajorityElement.java) |
+| 19 | Sort `0`, `1`, `2` in-place (Dutch National Flag) | Done | [Q19_Sort012DutchFlag.java](Day05_Intermediate_Loops_Arrays/Q19_Sort012DutchFlag.java) |
+| 20 | Intersection of two arrays | Done | [Q20_IntersectionOfTwoArrays.java](Day05_Intermediate_Loops_Arrays/Q20_IntersectionOfTwoArrays.java) |
+| 21 | Union of two arrays | Done | [Q21_UnionOfTwoArrays.java](Day05_Intermediate_Loops_Arrays/Q21_UnionOfTwoArrays.java) |
+| 22 | Separate even and odd numbers | Done | [Q22_SeparateEvenAndOdd.java](Day05_Intermediate_Loops_Arrays/Q22_SeparateEvenAndOdd.java) |
+| 23 | Contiguous subarray with given sum | Done | [Q23_SubarrayWithGivenSum.java](Day05_Intermediate_Loops_Arrays/Q23_SubarrayWithGivenSum.java) |
+| 24 | Best time to buy and sell stock | Done | [Q24_BestTimeBuySellStock.java](Day05_Intermediate_Loops_Arrays/Q24_BestTimeBuySellStock.java) |
+| 25 | Product of array except self | Done | [Q25_ProductExceptSelf.java](Day05_Intermediate_Loops_Arrays/Q25_ProductExceptSelf.java) |
