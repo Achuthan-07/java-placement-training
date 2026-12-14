@@ -174,3 +174,38 @@ Tracking daily Java & DSA practice problems for Phase 1 placement training.
 | 23 | Contiguous subarray with given sum | Done | [Q23_SubarrayWithGivenSum.java](Day05_Intermediate_Loops_Arrays/Q23_SubarrayWithGivenSum.java) |
 | 24 | Best time to buy and sell stock | Done | [Q24_BestTimeBuySellStock.java](Day05_Intermediate_Loops_Arrays/Q24_BestTimeBuySellStock.java) |
 | 25 | Product of array except self | Done | [Q25_ProductExceptSelf.java](Day05_Intermediate_Loops_Arrays/Q25_ProductExceptSelf.java) |
+
+## Day 06 — Strings
+
+| # | Problem | Status | Solution |
+|---|---------|--------|----------|
+| 01 | Read string and find length manually | Done | [Q01_ReadAndPrintString.java](Day06_Strings/Q01_ReadAndPrintString.java) |
+| 02 | Count vowels, consonants, digits, spaces | Done | [Q02_CountVowelsAndConsonants.java](Day06_Strings/Q02_CountVowelsAndConsonants.java) |
+| 03 | Reverse a string | Done | [Q03_ReverseString.java](Day06_Strings/Q03_ReverseString.java) |
+| 04 | Check palindrome string | Done | [Q04_PalindromeString.java](Day06_Strings/Q04_PalindromeString.java) |
+| 05 | Toggle case of each character | Done | [Q05_ToggleCase.java](Day06_Strings/Q05_ToggleCase.java) |
+| 06 | Convert to uppercase and lowercase manually | Done | [Q06_ToUpperAndLowerManual.java](Day06_Strings/Q06_ToUpperAndLowerManual.java) |
+| 07 | Compare two strings | Done | [Q07_CompareTwoStrings.java](Day06_Strings/Q07_CompareTwoStrings.java) |
+| 08 | Remove all spaces from a string | Done | [Q08_RemoveSpaces.java](Day06_Strings/Q08_RemoveSpaces.java) |
+| 09 | Replace vowels with `*` | Done | [Q09_ReplaceVowels.java](Day06_Strings/Q09_ReplaceVowels.java) |
+| 10 | Character frequency in a string | Done | [Q10_CharFrequency.java](Day06_Strings/Q10_CharFrequency.java) |
+| 11 | Count words in a sentence | Done | [Q11_CountWords.java](Day06_Strings/Q11_CountWords.java) |
+| 12 | Reverse each word in a sentence | Done | [Q12_ReverseEachWord.java](Day06_Strings/Q12_ReverseEachWord.java) |
+| 13 | Reverse the order of words in a sentence | Done | [Q13_ReverseWordOrder.java](Day06_Strings/Q13_ReverseWordOrder.java) |
+| 14 | Convert sentence to title case | Done | [Q14_TitleCaseSentence.java](Day06_Strings/Q14_TitleCaseSentence.java) |
+| 15 | Find the longest word in a sentence | Done | [Q15_LongestWord.java](Day06_Strings/Q15_LongestWord.java) |
+| 16 | Remove duplicate characters | Done | [Q16_RemoveDuplicateChars.java](Day06_Strings/Q16_RemoveDuplicateChars.java) |
+| 17 | First non-repeating character | Done | [Q17_FirstNonRepeatingChar.java](Day06_Strings/Q17_FirstNonRepeatingChar.java) |
+| 18 | Most frequent character | Done | [Q18_MostFrequentChar.java](Day06_Strings/Q18_MostFrequentChar.java) |
+| 19 | Check if string contains only digits | Done | [Q19_CheckOnlyDigits.java](Day06_Strings/Q19_CheckOnlyDigits.java) |
+| 20 | Substring search | Done | [Q20_SubstringSearch.java](Day06_Strings/Q20_SubstringSearch.java) |
+| 21 | Check if two strings are anagrams | Done | [Q21_AnagramCheck.java](Day06_Strings/Q21_AnagramCheck.java) |
+| 22 | Check if sentence is a pangram | Done | [Q22_PangramCheck.java](Day06_Strings/Q22_PangramCheck.java) |
+| 23 | Check if one string is a rotation of another | Done | [Q23_StringRotationCheck.java](Day06_Strings/Q23_StringRotationCheck.java) |
+| 24 | Run-length string compression | Done | [Q24_StringCompression.java](Day06_Strings/Q24_StringCompression.java) |
+| 25 | Valid alphanumeric palindrome | Done | [Q25_ValidPalindromeAlphanumeric.java](Day06_Strings/Q25_ValidPalindromeAlphanumeric.java) |
+| 26 | Longest common prefix among `N` strings | Done | [Q26_LongestCommonPrefix.java](Day06_Strings/Q26_LongestCommonPrefix.java) |
+| 27 | Remove consecutive duplicate characters | Done | [Q27_RemoveConsecutiveDuplicates.java](Day06_Strings/Q27_RemoveConsecutiveDuplicates.java) |
+| 28 | Sum of numbers embedded in a string | Done | [Q28_SumOfNumbersInString.java](Day06_Strings/Q28_SumOfNumbersInString.java) |
+| 29 | Valid balanced parentheses | Done | [Q29_ValidParentheses.java](Day06_Strings/Q29_ValidParentheses.java) |
+| 30 | Longest substring without repeating characters | Done | [Q30_LongestSubstringWithoutRepeating.java](Day06_Strings/Q30_LongestSubstringWithoutRepeating.java) |
