@@ -209,3 +209,38 @@ Tracking daily Java & DSA practice problems for Phase 1 placement training.
 | 28 | Sum of numbers embedded in a string | Done | [Q28_SumOfNumbersInString.java](Day06_Strings/Q28_SumOfNumbersInString.java) |
 | 29 | Valid balanced parentheses | Done | [Q29_ValidParentheses.java](Day06_Strings/Q29_ValidParentheses.java) |
 | 30 | Longest substring without repeating characters | Done | [Q30_LongestSubstringWithoutRepeating.java](Day06_Strings/Q30_LongestSubstringWithoutRepeating.java) |
+
+## Day 07 — 2D Arrays (Matrices)
+
+| # | Problem | Status | Solution |
+|---|---------|--------|----------|
+| 01 | Read `R x C` matrix and print | Done | [Q01_ReadAndPrintMatrix.java](Day07_2D_Arrays/Q01_ReadAndPrintMatrix.java) |
+| 02 | Sum and average of all matrix elements | Done | [Q02_SumOfAllElements.java](Day07_2D_Arrays/Q02_SumOfAllElements.java) |
+| 03 | Maximum and minimum element in matrix | Done | [Q03_MaxAndMinInMatrix.java](Day07_2D_Arrays/Q03_MaxAndMinInMatrix.java) |
+| 04 | Row-wise sum of matrix | Done | [Q04_RowWiseSum.java](Day07_2D_Arrays/Q04_RowWiseSum.java) |
+| 05 | Column-wise sum of matrix | Done | [Q05_ColumnWiseSum.java](Day07_2D_Arrays/Q05_ColumnWiseSum.java) |
+| 06 | Count even and odd elements in matrix | Done | [Q06_CountEvenOddInMatrix.java](Day07_2D_Arrays/Q06_CountEvenOddInMatrix.java) |
+| 07 | Search element in matrix | Done | [Q07_SearchInMatrix.java](Day07_2D_Arrays/Q07_SearchInMatrix.java) |
+| 08 | Matrix addition | Done | [Q08_MatrixAddition.java](Day07_2D_Arrays/Q08_MatrixAddition.java) |
+| 09 | Matrix subtraction | Done | [Q09_MatrixSubtraction.java](Day07_2D_Arrays/Q09_MatrixSubtraction.java) |
+| 10 | Matrix multiplication | Done | [Q10_MatrixMultiplication.java](Day07_2D_Arrays/Q10_MatrixMultiplication.java) |
+| 11 | Transpose of a matrix | Done | [Q11_TransposeMatrix.java](Day07_2D_Arrays/Q11_TransposeMatrix.java) |
+| 12 | Principal and secondary diagonal sums | Done | [Q12_PrincipalAndSecondaryDiagonalSum.java](Day07_2D_Arrays/Q12_PrincipalAndSecondaryDiagonalSum.java) |
+| 13 | Check Identity matrix | Done | [Q13_IdentityMatrixCheck.java](Day07_2D_Arrays/Q13_IdentityMatrixCheck.java) |
+| 14 | Check Symmetric matrix | Done | [Q14_SymmetricMatrixCheck.java](Day07_2D_Arrays/Q14_SymmetricMatrixCheck.java) |
+| 15 | Check Sparse matrix | Done | [Q15_SparseMatrixCheck.java](Day07_2D_Arrays/Q15_SparseMatrixCheck.java) |
+| 16 | Print upper triangular matrix | Done | [Q16_UpperTriangularMatrix.java](Day07_2D_Arrays/Q16_UpperTriangularMatrix.java) |
+| 17 | Print lower triangular matrix | Done | [Q17_LowerTriangularMatrix.java](Day07_2D_Arrays/Q17_LowerTriangularMatrix.java) |
+| 18 | Print boundary elements of matrix | Done | [Q18_BoundaryElements.java](Day07_2D_Arrays/Q18_BoundaryElements.java) |
+| 19 | Row with maximum sum | Done | [Q19_RowWithMaxSum.java](Day07_2D_Arrays/Q19_RowWithMaxSum.java) |
+| 20 | Maximum element in each row | Done | [Q20_MaxElementInEachRow.java](Day07_2D_Arrays/Q20_MaxElementInEachRow.java) |
+| 21 | Reverse each row of matrix | Done | [Q21_ReverseEachRow.java](Day07_2D_Arrays/Q21_ReverseEachRow.java) |
+| 22 | Interchange primary and secondary diagonals | Done | [Q22_InterchangeDiagonals.java](Day07_2D_Arrays/Q22_InterchangeDiagonals.java) |
+| 23 | Check if two matrices are equal | Done | [Q23_CheckEqualMatrices.java](Day07_2D_Arrays/Q23_CheckEqualMatrices.java) |
+| 24 | Snake (zig-zag) row traversal | Done | [Q24_SnakePatternTraversal.java](Day07_2D_Arrays/Q24_SnakePatternTraversal.java) |
+| 25 | Wave (column) traversal | Done | [Q25_WavePatternColumnTraversal.java](Day07_2D_Arrays/Q25_WavePatternColumnTraversal.java) |
+| 26 | Spiral matrix traversal | Done | [Q26_SpiralTraversal.java](Day07_2D_Arrays/Q26_SpiralTraversal.java) |
+| 27 | Rotate square matrix 90° clockwise | Done | [Q27_RotateMatrix90Clockwise.java](Day07_2D_Arrays/Q27_RotateMatrix90Clockwise.java) |
+| 28 | Search in row- & column-sorted matrix | Done | [Q28_SearchSortedMatrix.java](Day07_2D_Arrays/Q28_SearchSortedMatrix.java) |
+| 29 | Set matrix zeroes (`O(1)` space) | Done | [Q29_SetMatrixZeros.java](Day07_2D_Arrays/Q29_SetMatrixZeros.java) |
+| 30 | Saddle point in matrix | Done | [Q30_SaddlePoint.java](Day07_2D_Arrays/Q30_SaddlePoint.java) |
