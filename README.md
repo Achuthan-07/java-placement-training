@@ -244,3 +244,38 @@ Tracking daily Java & DSA practice problems for Phase 1 placement training.
 | 28 | Search in row- & column-sorted matrix | Done | [Q28_SearchSortedMatrix.java](Day07_2D_Arrays/Q28_SearchSortedMatrix.java) |
 | 29 | Set matrix zeroes (`O(1)` space) | Done | [Q29_SetMatrixZeros.java](Day07_2D_Arrays/Q29_SetMatrixZeros.java) |
 | 30 | Saddle point in matrix | Done | [Q30_SaddlePoint.java](Day07_2D_Arrays/Q30_SaddlePoint.java) |
+
+## Day 08 — Intermediate & Hard Interview Strings
+
+| # | Problem | Status | Solution |
+|---|---------|--------|----------|
+| 01 | Isomorphic strings | Done | [Q01_IsomorphicStrings.java](Day08_Intermediate_Hard_Strings/Q01_IsomorphicStrings.java) |
+| 02 | Word pattern matching | Done | [Q02_WordPattern.java](Day08_Intermediate_Hard_Strings/Q02_WordPattern.java) |
+| 03 | Group anagrams | Done | [Q03_GroupAnagrams.java](Day08_Intermediate_Hard_Strings/Q03_GroupAnagrams.java) |
+| 04 | Valid palindrome after at most 1 deletion | Done | [Q04_ValidPalindromeAfterOneDelete.java](Day08_Intermediate_Hard_Strings/Q04_ValidPalindromeAfterOneDelete.java) |
+| 05 | Longest palindromic substring | Done | [Q05_LongestPalindromicSubstring.java](Day08_Intermediate_Hard_Strings/Q05_LongestPalindromicSubstring.java) |
+| 06 | Count all palindromic substrings | Done | [Q06_CountPalindromicSubstrings.java](Day08_Intermediate_Hard_Strings/Q06_CountPalindromicSubstrings.java) |
+| 07 | Roman numeral to integer | Done | [Q07_RomanToInteger.java](Day08_Intermediate_Hard_Strings/Q07_RomanToInteger.java) |
+| 08 | Integer to Roman numeral | Done | [Q08_IntegerToRoman.java](Day08_Intermediate_Hard_Strings/Q08_IntegerToRoman.java) |
+| 09 | String to integer (`atoi` with overflow clamping) | Done | [Q09_StringToIntegerAtoi.java](Day08_Intermediate_Hard_Strings/Q09_StringToIntegerAtoi.java) |
+| 10 | Add large numbers as strings | Done | [Q10_AddLargeNumberStrings.java](Day08_Intermediate_Hard_Strings/Q10_AddLargeNumberStrings.java) |
+| 11 | Multiply large numbers as strings | Done | [Q11_MultiplyLargeNumberStrings.java](Day08_Intermediate_Hard_Strings/Q11_MultiplyLargeNumberStrings.java) |
+| 12 | Count and Say sequence (`N`-th term) | Done | [Q12_CountAndSay.java](Day08_Intermediate_Hard_Strings/Q12_CountAndSay.java) |
+| 13 | Check if string is a subsequence | Done | [Q13_IsSubsequence.java](Day08_Intermediate_Hard_Strings/Q13_IsSubsequence.java) |
+| 14 | Sort characters by descending frequency | Done | [Q14_SortCharactersByFrequency.java](Day08_Intermediate_Hard_Strings/Q14_SortCharactersByFrequency.java) |
+| 15 | First repeated word in a sentence | Done | [Q15_FirstRepeatedWord.java](Day08_Intermediate_Hard_Strings/Q15_FirstRepeatedWord.java) |
+| 16 | Longest repeating character replacement | Done | [Q16_LongestRepeatingCharReplacement.java](Day08_Intermediate_Hard_Strings/Q16_LongestRepeatingCharReplacement.java) |
+| 17 | Minimum window substring | Done | [Q17_MinimumWindowSubstring.java](Day08_Intermediate_Hard_Strings/Q17_MinimumWindowSubstring.java) |
+| 18 | Find all anagram start indices in a string | Done | [Q18_FindAllAnagramsInString.java](Day08_Intermediate_Hard_Strings/Q18_FindAllAnagramsInString.java) |
+| 19 | Decode nested encoded string (`3[a2[c]]`) | Done | [Q19_DecodeString.java](Day08_Intermediate_Hard_Strings/Q19_DecodeString.java) |
+| 20 | Longest valid parentheses substring | Done | [Q20_LongestValidParentheses.java](Day08_Intermediate_Hard_Strings/Q20_LongestValidParentheses.java) |
+| 21 | Remove `K` digits for smallest number | Done | [Q21_RemoveKDigits.java](Day08_Intermediate_Hard_Strings/Q21_RemoveKDigits.java) |
+| 22 | Reorganize string (no adjacent duplicates) | Done | [Q22_ReorganizeString.java](Day08_Intermediate_Hard_Strings/Q22_ReorganizeString.java) |
+| 23 | Unique permutations of a string | Done | [Q23_StringPermutations.java](Day08_Intermediate_Hard_Strings/Q23_StringPermutations.java) |
+| 24 | Generate all valid parentheses combinations | Done | [Q24_GenerateValidParentheses.java](Day08_Intermediate_Hard_Strings/Q24_GenerateValidParentheses.java) |
+| 25 | Word break (dictionary segmentation DP) | Done | [Q25_WordBreakCheck.java](Day08_Intermediate_Hard_Strings/Q25_WordBreakCheck.java) |
+| 26 | Edit distance (Levenshtein DP) | Done | [Q26_EditDistance.java](Day08_Intermediate_Hard_Strings/Q26_EditDistance.java) |
+| 27 | Longest common subsequence (LCS DP) | Done | [Q27_LongestCommonSubsequence.java](Day08_Intermediate_Hard_Strings/Q27_LongestCommonSubsequence.java) |
+| 28 | Wildcard pattern matching (`?` and `*`) | Done | [Q28_WildcardPatternMatching.java](Day08_Intermediate_Hard_Strings/Q28_WildcardPatternMatching.java) |
+| 29 | KMP pattern search (`O(N + M)`) | Done | [Q29_KmpPatternSearch.java](Day08_Intermediate_Hard_Strings/Q29_KmpPatternSearch.java) |
+| 30 | Smallest window containing all distinct characters | Done | [Q30_SmallestWindowAllDistinct.java](Day08_Intermediate_Hard_Strings/Q30_SmallestWindowAllDistinct.java) |
