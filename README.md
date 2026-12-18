@@ -279,3 +279,85 @@ Tracking daily Java & DSA practice problems for Phase 1 placement training.
 | 28 | Wildcard pattern matching (`?` and `*`) | Done | [Q28_WildcardPatternMatching.java](Day08_Intermediate_Hard_Strings/Q28_WildcardPatternMatching.java) |
 | 29 | KMP pattern search (`O(N + M)`) | Done | [Q29_KmpPatternSearch.java](Day08_Intermediate_Hard_Strings/Q29_KmpPatternSearch.java) |
 | 30 | Smallest window containing all distinct characters | Done | [Q30_SmallestWindowAllDistinct.java](Day08_Intermediate_Hard_Strings/Q30_SmallestWindowAllDistinct.java) |
+
+## Day 09 — Object-Oriented Programming (OOP: 60 Programs)
+
+### 1. Encapsulation (`01_Encapsulation`)
+
+| # | Level | Problem | Status | Solution |
+|---|-------|---------|--------|----------|
+| E01 | Easy | Student fields with getters and setters | Done | [E01_StudentBasic.java](Day09_OOP/01_Encapsulation/E01_StudentBasic.java) |
+| E02 | Easy | Rectangle dimensions with area & perimeter | Done | [E02_RectangleEncapsulation.java](Day09_OOP/01_Encapsulation/E02_RectangleEncapsulation.java) |
+| E03 | Easy | Book details with constructors & `toString` | Done | [E03_BookDetails.java](Day09_OOP/01_Encapsulation/E03_BookDetails.java) |
+| E04 | Easy | Circle radius validation in setter | Done | [E04_CircleRadiusValidation.java](Day09_OOP/01_Encapsulation/E04_CircleRadiusValidation.java) |
+| E05 | Easy | Employee salary with positive raise check | Done | [E05_EmployeeSalary.java](Day09_OOP/01_Encapsulation/E05_EmployeeSalary.java) |
+| E06 | Intermediate | Bank account with PIN & balance protection | Done | [E06_BankAccountValidation.java](Day09_OOP/01_Encapsulation/E06_BankAccountValidation.java) |
+| E07 | Intermediate | Product inventory stock validation | Done | [E07_ProductInventory.java](Day09_OOP/01_Encapsulation/E07_ProductInventory.java) |
+| E08 | Intermediate | Temperature stored in Kelvin (`>= 0`) | Done | [E08_TemperatureConverter.java](Day09_OOP/01_Encapsulation/E08_TemperatureConverter.java) |
+| E09 | Intermediate | Date validation with leap-year rules | Done | [E09_DateValidation.java](Day09_OOP/01_Encapsulation/E09_DateValidation.java) |
+| E10 | Intermediate | Constructor chaining (`this(...)`) & object counter | Done | [E10_ConstructorChainingThis.java](Day09_OOP/01_Encapsulation/E10_ConstructorChainingThis.java) |
+| E11 | Hard | Immutable student record with defensive array copy | Done | [E11_ImmutableStudentRecord.java](Day09_OOP/01_Encapsulation/E11_ImmutableStudentRecord.java) |
+| E12 | Hard | Unmodifiable team roster & defensive list copy | Done | [E12_DefensiveCopyTeam.java](Day09_OOP/01_Encapsulation/E12_DefensiveCopyTeam.java) |
+| E13 | Hard | Thread-safe double-checked Singleton logger | Done | [E13_SingletonLogger.java](Day09_OOP/01_Encapsulation/E13_SingletonLogger.java) |
+| E14 | Hard | Fluent Builder pattern with `build()` validation | Done | [E14_BuilderPatternUser.java](Day09_OOP/01_Encapsulation/E14_BuilderPatternUser.java) |
+| E15 | Hard | Encapsulated `O(1)` LRU Cache | Done | [E15_LruCacheEncapsulated.java](Day09_OOP/01_Encapsulation/E15_LruCacheEncapsulated.java) |
+
+### 2. Inheritance (`02_Inheritance`)
+
+| # | Level | Problem | Status | Solution |
+|---|-------|---------|--------|----------|
+| I01 | Easy | Single inheritance (`Dog extends Animal`) | Done | [I01_SingleInheritanceAnimal.java](Day09_OOP/02_Inheritance/I01_SingleInheritanceAnimal.java) |
+| I02 | Easy | `Student extends Person` using `super(...)` | Done | [I02_PersonStudentInheritance.java](Day09_OOP/02_Inheritance/I02_PersonStudentInheritance.java) |
+| I03 | Easy | Hierarchical inheritance (`Car`, `Bike` extend `Vehicle`) | Done | [I03_VehicleCarBike.java](Day09_OOP/02_Inheritance/I03_VehicleCarBike.java) |
+| I04 | Easy | Multilevel inheritance (`Device` → `Computer` → `Laptop`) | Done | [I04_MultilevelDevice.java](Day09_OOP/02_Inheritance/I04_MultilevelDevice.java) |
+| I05 | Easy | `Manager extends Employee` pay with bonus | Done | [I05_EmployeeManagerBonus.java](Day09_OOP/02_Inheritance/I05_EmployeeManagerBonus.java) |
+| I06 | Intermediate | Constructor execution order across 3 levels | Done | [I06_ConstructorExecutionOrder.java](Day09_OOP/02_Inheritance/I06_ConstructorExecutionOrder.java) |
+| I07 | Intermediate | `super.field` & `super.method()` resolution | Done | [I07_SuperFieldAndMethod.java](Day09_OOP/02_Inheritance/I07_SuperFieldAndMethod.java) |
+| I08 | Intermediate | `SavingsAccount` & `CurrentAccount` overdraft | Done | [I08_BankAccountTypes.java](Day09_OOP/02_Inheritance/I08_BankAccountTypes.java) |
+| I09 | Intermediate | `Shape2D` → `Rectangle` → `Square` hierarchy | Done | [I09_ShapeHierarchyArea.java](Day09_OOP/02_Inheritance/I09_ShapeHierarchyArea.java) |
+| I10 | Intermediate | `final` methods and `final` utility classes | Done | [I10_FinalClassAndMethod.java](Day09_OOP/02_Inheritance/I10_FinalClassAndMethod.java) |
+| I11 | Hard | Covariant return types in overridden methods | Done | [I11_CovariantReturnType.java](Day09_OOP/02_Inheritance/I11_CovariantReturnType.java) |
+| I12 | Hard | `equals()` and `hashCode()` across inheritance | Done | [I12_ObjectEqualsHashCodeInheritance.java](Day09_OOP/02_Inheritance/I12_ObjectEqualsHashCodeInheritance.java) |
+| I13 | Hard | Protected pipeline hooks across hierarchy | Done | [I13_ProtectedAccessAcrossHierarchy.java](Day09_OOP/02_Inheritance/I13_ProtectedAccessAcrossHierarchy.java) |
+| I14 | Hard | Composition over inheritance (`InstrumentedSet`) | Done | [I14_CompositionOverInheritance.java](Day09_OOP/02_Inheritance/I14_CompositionOverInheritance.java) |
+| I15 | Hard | Library item hierarchy with late-fee rules | Done | [I15_LibraryItemHierarchy.java](Day09_OOP/02_Inheritance/I15_LibraryItemHierarchy.java) |
+
+### 3. Polymorphism (`03_Polymorphism`)
+
+| # | Level | Problem | Status | Solution |
+|---|-------|---------|--------|----------|
+| P01 | Easy | Calculator method overloading | Done | [P01_CalculatorOverloading.java](Day09_OOP/03_Polymorphism/P01_CalculatorOverloading.java) |
+| P02 | Easy | Overloaded `area()` for circle, rectangle, triangle | Done | [P02_AreaOverloading.java](Day09_OOP/03_Polymorphism/P02_AreaOverloading.java) |
+| P03 | Easy | Runtime overriding (`Animal` sound) | Done | [P03_SimpleOverridingSound.java](Day09_OOP/03_Polymorphism/P03_SimpleOverridingSound.java) |
+| P04 | Easy | Constructor overloading in `Box` | Done | [P04_ConstructorOverloadingBox.java](Day09_OOP/03_Polymorphism/P04_ConstructorOverloadingBox.java) |
+| P05 | Easy | Overloaded `print()` for `int`, `String`, `int[]` | Done | [P05_PrinterOverloading.java](Day09_OOP/03_Polymorphism/P05_PrinterOverloading.java) |
+| P06 | Intermediate | Dynamic dispatch for payment methods | Done | [P06_RuntimeDispatchPayment.java](Day09_OOP/03_Polymorphism/P06_RuntimeDispatchPayment.java) |
+| P07 | Intermediate | Overload resolution & type widening | Done | [P07_OverloadingTypePromotion.java](Day09_OOP/03_Polymorphism/P07_OverloadingTypePromotion.java) |
+| P08 | Intermediate | Static method hiding vs instance overriding | Done | [P08_StaticMethodHidingVsOverriding.java](Day09_OOP/03_Polymorphism/P08_StaticMethodHidingVsOverriding.java) |
+| P09 | Intermediate | Field shadowing vs runtime method dispatch | Done | [P09_FieldShadowingVsMethodDispatch.java](Day09_OOP/03_Polymorphism/P09_FieldShadowingVsMethodDispatch.java) |
+| P10 | Intermediate | Safe downcasting with `instanceof` pattern matching | Done | [P10_InstanceofPatternDowncasting.java](Day09_OOP/03_Polymorphism/P10_InstanceofPatternDowncasting.java) |
+| P11 | Hard | Runtime-swappable sorting Strategy pattern | Done | [P11_StrategyPatternSorting.java](Day09_OOP/03_Polymorphism/P11_StrategyPatternSorting.java) |
+| P12 | Hard | Polymorphic notification dispatcher | Done | [P12_NotificationDispatcher.java](Day09_OOP/03_Polymorphism/P12_NotificationDispatcher.java) |
+| P13 | Hard | AST arithmetic expression evaluator | Done | [P13_ExpressionEvaluatorAst.java](Day09_OOP/03_Polymorphism/P13_ExpressionEvaluatorAst.java) |
+| P14 | Hard | Composable discount Decorator engine | Done | [P14_DiscountEngineDecorator.java](Day09_OOP/03_Polymorphism/P14_DiscountEngineDecorator.java) |
+| P15 | Hard | Parking lot vehicle sizing & fee polymorphism | Done | [P15_ParkingLotPolymorphicVehicles.java](Day09_OOP/03_Polymorphism/P15_ParkingLotPolymorphicVehicles.java) |
+
+### 4. Abstraction (`04_Abstraction`)
+
+| # | Level | Problem | Status | Solution |
+|---|-------|---------|--------|----------|
+| A01 | Easy | `abstract class Shape` with concrete display | Done | [A01_AbstractShape.java](Day09_OOP/04_Abstraction/A01_AbstractShape.java) |
+| A02 | Easy | `interface Flyable` (`Bird`, `Airplane`) | Done | [A02_BasicInterfaceFlyable.java](Day09_OOP/04_Abstraction/A02_BasicInterfaceFlyable.java) |
+| A03 | Easy | `abstract class Appliance` (`Fan`, `AC`) | Done | [A03_AbstractAppliance.java](Day09_OOP/04_Abstraction/A03_AbstractAppliance.java) |
+| A04 | Easy | Multiple interfaces (`Swimmable`, `Flyable`) | Done | [A04_MultipleInterfacesDuck.java](Day09_OOP/04_Abstraction/A04_MultipleInterfacesDuck.java) |
+| A05 | Easy | Interface constants & tax calculation | Done | [A05_InterfaceConstantsAndMethods.java](Day09_OOP/04_Abstraction/A05_InterfaceConstantsAndMethods.java) |
+| A06 | Intermediate | `default` and `static` methods in interfaces | Done | [A06_DefaultAndStaticInterfaceMethods.java](Day09_OOP/04_Abstraction/A06_DefaultAndStaticInterfaceMethods.java) |
+| A07 | Intermediate | Resolving diamond `default` method conflicts | Done | [A07_DiamondDefaultConflict.java](Day09_OOP/04_Abstraction/A07_DiamondDefaultConflict.java) |
+| A08 | Intermediate | Template Method pattern (`ReportGenerator`) | Done | [A08_TemplateMethodReport.java](Day09_OOP/04_Abstraction/A08_TemplateMethodReport.java) |
+| A09 | Intermediate | `Comparable` and `Comparator` abstractions | Done | [A09_ComparableAndComparator.java](Day09_OOP/04_Abstraction/A09_ComparableAndComparator.java) |
+| A10 | Intermediate | Custom `@FunctionalInterface` composition | Done | [A10_FunctionalInterfaceLambda.java](Day09_OOP/04_Abstraction/A10_FunctionalInterfaceLambda.java) |
+| A11 | Hard | Abstract Factory for UI themes | Done | [A11_AbstractFactoryUi.java](Day09_OOP/04_Abstraction/A11_AbstractFactoryUi.java) |
+| A12 | Hard | Observer `EventBus` publish/subscribe | Done | [A12_ObserverEventBus.java](Day09_OOP/04_Abstraction/A12_ObserverEventBus.java) |
+| A13 | Hard | Command pattern with Undo support | Done | [A13_PluginCommandRegistry.java](Day09_OOP/04_Abstraction/A13_PluginCommandRegistry.java) |
+| A14 | Hard | Adapter pattern for payment gateways | Done | [A14_PaymentGatewayAdapter.java](Day09_OOP/04_Abstraction/A14_PaymentGatewayAdapter.java) |
+| A15 | Hard | Mini ride-sharing OOP system | Done | [A15_MiniRideSharingSystem.java](Day09_OOP/04_Abstraction/A15_MiniRideSharingSystem.java) |
